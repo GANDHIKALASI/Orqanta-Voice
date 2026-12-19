@@ -292,6 +292,27 @@ response.stream_to_file("hindi_output.mp3")
 
 ---
 
+## 🧪 Examples
+
+Runnable scripts in [`examples/`](examples/):
+
+| Script | What it shows |
+| :--- | :--- |
+| [`examples/synthesize.py`](examples/synthesize.py) | Command-line synthesis — text + language + voice → WAV file, including reference-audio cloning flags |
+| [`examples/clone_voice.py`](examples/clone_voice.py) | Zero-shot voice cloning in Python and over HTTP (clone only voices you own or have documented consent to use) |
+| [`examples/ws_stream.py`](examples/ws_stream.py) | WebSocket streaming client that reports time-to-first-audio, with two concurrent contexts on one socket |
+| [`examples/openai_client.py`](examples/openai_client.py) | Using the OpenAI Python SDK against a running `orqanta_voice.server` |
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome — bug reports, language/voice improvements, docs, and examples. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first for setup, testing (`./run_tests.sh`), and PR guidelines.
+
+Found a bug or have an idea? [Open an issue](https://github.com/GANDHIKALASI/Orqanta-Voice/issues).
+
+---
+
 ## 📄 License
 
 Orqanta-Voice is licensed under the **[Apache License 2.0](LICENSE)**.
